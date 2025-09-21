@@ -1,7 +1,7 @@
 ---
 title: "Activity 4 - Simplifying code with functions"
 date: 2019-07-25T13:24:17-07:00
-weight: 6
+weight: 6 
 draft: false
 ---
 

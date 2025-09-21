@@ -1,7 +1,7 @@
 ---
 title: "Activity 5 - Drawing a honeycomb"
 date: 2019-07-25T13:24:17-07:00
-weight: 7
+weight: 8 
 draft: false
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Activity 7 - Drawing a figure 8"
 date: 2019-07-25T13:24:17-07:00
-weight: 10
+weight: 11
 draft: false
 ---
 

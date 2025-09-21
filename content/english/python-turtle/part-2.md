@@ -1,7 +1,7 @@
 ---
 title: "Part 2 - Building a Mandala Flower"
 date: 2019-07-25T13:24:17-07:00
-weight: 8
+weight: 9
 draft: false
 ---
 
